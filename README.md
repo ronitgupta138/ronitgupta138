@@ -60,6 +60,9 @@ ronit@workstation:~$ aero doctor --summary
 
 | Repository | Ecosystem / Subsystem | Contribution Scope | Status |
 | :--- | :--- | :--- | :---: |
+| **[`linuxmint/nemo#3859`](https://github.com/linuxmint/nemo/pull/3859)** | C / Desktop Environments | Fixed desktop file rename box styling and contrast on dark themes (#3843) | `MERGED` |
+| **[`ratatui/ratatui#2851`](https://github.com/ratatui/ratatui/pull/2851)** | Rust / Terminal Systems | Clipped table widget rendering strictly to buffer bounds | `MERGED` |
+| **[`ratatui/ratatui#2841`](https://github.com/ratatui/ratatui/pull/2841)** | Rust / Terminal Systems | Clipped list widget rendering strictly to buffer bounds | `MERGED` |
 | **[`redis/lettuce#3963`](https://github.com/redis/lettuce/pull/3963)** | Java / Core Redis Driver | Forwarded raw `ByteBuffer` errors in `MultiOutput` to preserve per-element error tolerance in transactions (#3960) | `MERGED` |
 | **[`ratatui/ratatui#2850`](https://github.com/ratatui/ratatui/pull/2850)** | Rust / Terminal Systems | Guarded `Buffer::set_stringn` against out-of-bounds panics on degenerate terminal viewports (#2810) | `MERGED` |
 | **[`redisson/redisson#7390`](https://github.com/redisson/redisson/pull/7390)** | Java / Distributed Storage | Added `RBatch.getMap` variants accepting custom `MapOptions` (#6096) | `MERGED` |
