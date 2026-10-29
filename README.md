@@ -119,7 +119,7 @@ ronit@workstation:~$ aero doctor --summary
 </a>
 &nbsp;
 <a href="https://github.com/ronitgupta138">
-  <img src="https://img.shields.io/github/followers/ronitgupta138?style=flat-square&label=Followers&labelColor=0a0b0e&color=0891b2&logo=github&logoColor=00f2fe" alt="Followers" />
+  <img src="https://img.shields.io/github/followers/ronitgupta138?style=flat-square&label=Followers&labelColor=0a0b0e&color=0891b2&logo=github&logoColor=00f2fe&cacheSeconds=3600" alt="Followers" />
 </a>
 
 <br/>
